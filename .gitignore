@@ -4,7 +4,6 @@ npm-debug.log
 dist/
 node_modules/
 
-.vscode/*
 
 
 dist
@@ -25,3 +24,4 @@ package/
 docs/reference/README.md
 publish.sh
 unpack.sh
+config.bat

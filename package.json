@@ -11,8 +11,8 @@
     "node": ">=10"
   },
   "scripts": {
-    "start": "tsdx watch",
-    "build": "tsdx build",
+    "start": "node init && tsdx watch",
+    "build": "node init && tsdx build",
     "test:tsdx": "tsdx test",
     "test": "firebase emulators:exec --only firestore,database,auth --project rxfire-525a3 \"tsdx test --detectOpenHandles --forceExit\"",
     "lint": "tsdx lint src test",
